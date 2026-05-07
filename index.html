@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarmoq Xavfsizligi - Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Quiz tanlash ekrani -->
+        <div id="select-screen" class="screen active">
+            <div class="header-card">
+                <h1>Tarmoq Xavfsizligi</h1>
+                <p class="subtitle">Bilim sinovi - Quiz to'plami</p>
+            </div>
+            <div id="quiz-list" class="quiz-list"></div>
+        </div>
+
+        <!-- Boshlanish ekrani -->
+        <div id="start-screen" class="screen">
+            <div class="card">
+                <h1 id="start-title">Quiz</h1>
+                <h2 id="start-subtitle">Mavzu</h2>
+                <div class="info-box">
+                    <p><span class="icon-num"></span> <strong>Savollar soni:</strong> <span id="total-questions">0</span></p>
+                    <p><span class="icon-time"></span> <strong>Format:</strong> Test (4 ta variant)</p>
+                    <p><span class="icon-pass"></span> <strong>O'tish bali:</strong> 60%</p>
+                </div>
+                <button id="start-btn" class="btn btn-primary">Sinovni Boshlash</button>
+                <button id="review-btn" class="btn btn-secondary">Savollarni Ko'rish</button>
+                <button id="back-to-select" class="btn btn-link">← Quizlar ro'yxatiga qaytish</button>
+            </div>
+        </div>
+
+        <!-- Quiz ekrani -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-info">
+                    <span id="current-q">1</span> / <span id="total-q">0</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <div class="score-info">
+                    Ball: <span id="current-score">0</span>
+                </div>
+            </div>
+
+            <div class="quiz-card">
+                <div class="quiz-title-bar" id="quiz-title-bar"></div>
+                <h2 id="question-text"></h2>
+                <div id="options-container" class="options"></div>
+                <div id="feedback" class="feedback hidden"></div>
+                <div class="quiz-actions">
+                    <button id="exit-btn" class="btn btn-link">Chiqish</button>
+                    <button id="next-btn" class="btn btn-primary hidden">Keyingi savol</button>
+                    <button id="finish-btn" class="btn btn-success hidden">Yakunlash</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Natija ekrani -->
+        <div id="result-screen" class="screen">
+            <div class="card">
+                <h1 id="result-title">Tabriklaymiz!</h1>
+                <div class="result-circle">
+                    <div class="circle-content">
+                        <span id="final-score">0</span>
+                        <small>/<span id="final-total">0</span></small>
+                    </div>
+                </div>
+                <p id="result-percentage" class="result-percent">0%</p>
+                <p id="result-message" class="result-message"></p>
+                <div class="result-actions">
+                    <button id="retry-btn" class="btn btn-primary">Qaytadan boshlash</button>
+                    <button id="review-answers-btn" class="btn btn-secondary">Javoblarni ko'rish</button>
+                    <button id="home-btn" class="btn btn-link">← Bosh sahifaga</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ko'rib chiqish ekrani -->
+        <div id="review-screen" class="screen">
+            <div class="review-header">
+                <h2 id="review-title">Savollar va Javoblar</h2>
+                <button id="back-btn" class="btn btn-secondary">Orqaga</button>
+            </div>
+            <div id="review-content" class="review-content"></div>
+        </div>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
